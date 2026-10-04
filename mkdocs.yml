@@ -1,27 +1,31 @@
-site_name: AlfaDocs
-site_description: Dokumentacja AlfaDocs
-site_url: https://hdmain.github.io/alfadocs/
+site_name: AlfaHost Docs
+site_description: Dokumentacja AlfaHost / AlfaHost documentation
+site_url: https://docs.alfahost.eu/
+site_author: AlfaHost
 repo_url: https://github.com/hdmain/alfadocs
 repo_name: hdmain/alfadocs
+copyright: Copyright &copy; AlfaHost
 
 theme:
   name: material
   language: pl
+  logo: assets/images/logo.svg
+  favicon: assets/images/favicon.ico
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: red
+      accent: red
       toggle:
         icon: material/brightness-7
-        name: Tryb ciemny
+        name: Tryb ciemny / Dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: red
+      accent: red
       toggle:
         icon: material/brightness-4
-        name: Tryb jasny
+        name: Tryb jasny / Light mode
   features:
     - navigation.instant
     - navigation.tracking
@@ -32,8 +36,22 @@ theme:
     - content.code.copy
 
 plugins:
-  - search:
-      lang: pl
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      languages:
+        - locale: pl
+          default: true
+          name: Polski
+          build: true
+        - locale: en
+          name: English
+          build: true
+          nav_translations:
+            Start: Home
+            Przewodnik: Guide
 
 markdown_extensions:
   - admonition

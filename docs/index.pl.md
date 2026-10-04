@@ -1,14 +1,18 @@
-# AlfaDocs
+# AlfaHost Docs
 
-Witaj w dokumentacji **AlfaDocs**.
+Witaj w dokumentacji **AlfaHost**.
 
-Ta strona jest zbudowana na [MkDocs](https://www.mkdocs.org/) z motywem [Material](https://squidfunk.github.io/mkdocs-material/) i hostowana na GitHub Pages.
+Oficjalna dokumentacja usług AlfaHost — VPS, serwery gier i maszyny dedykowane z ochroną Anti-DDoS.
 
 ## Szybki start
 
 1. Edytuj pliki w katalogu `docs/`
 2. Spushuj zmiany na branch `main`
 3. GitHub Actions zbuduje i opublikuje stronę automatycznie
+
+## Języki
+
+Dokumentacja jest dostępna po **polsku** i po **angielsku**. Przełącznik języka znajdziesz w nagłówku strony.
 
 ## Lokalny podgląd
 
