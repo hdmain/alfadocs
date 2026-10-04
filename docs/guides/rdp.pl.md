@@ -49,4 +49,4 @@ xfreerdp /u:Administrator /v:203.0.113.10
 | --- | --- |
 | Timeout | IP, czy VPS działa, firewall / port 3389 |
 | Odmowa logowania | Hasło, nazwa użytkownika, layout klawiatury |
-| Czarny ekrar | Poczekaj chwilę lub zrestartuj VPS w panelu |
+| Czarny ekran | Poczekaj chwilę lub zrestartuj VPS w panelu |
