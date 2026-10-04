@@ -1,4 +1,4 @@
-# Remote desktop (RDP)
+﻿# Remote desktop (RDP)
 
 RDP is how you connect to a **Windows** server. You’ll find IP, username and password in the AlfaHost panel.
 
@@ -7,7 +7,7 @@ RDP is how you connect to a **Windows** server. You’ll find IP, username and p
 - Server IP address
 - Username (e.g. `Administrator`)
 - Password
-- RDP port — default **3389**
+- RDP port - default **3389**
 
 ## ClientOSH
 
@@ -16,13 +16,13 @@ ClientOSH includes an embedded RDP client (FreeRDP) in the same window as SSH/SF
 1. Download from [Releases](https://github.com/hdmain/clientosh/releases).
 2. Create an **RDP** session.
 3. Enter host, username and password.
-4. Connect — the desktop renders inside the app pane.
+4. Connect - the desktop renders inside the app pane.
 
 ```bash
 clientosh rdp Administrator@203.0.113.10 --name windows
 ```
 
-## Windows — Remote Desktop Connection
+## Windows - Remote Desktop Connection
 
 1. Press `Win + R`, type `mstsc`, press Enter.
 2. In Computer, enter the server IP.

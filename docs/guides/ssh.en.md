@@ -1,13 +1,13 @@
-# SSH login
+﻿# SSH login
 
 SSH (Secure Shell) is the standard way to connect to a Linux server. You’ll find login details (IP, user, password or key) in the AlfaHost panel after the service is activated.
 
 ## What you need
 
 - Server **IP address** (e.g. `203.0.113.10`)
-- **Username** — usually `root` on Linux, or another user shown in the panel
+- **Username** - usually `root` on Linux, or another user shown in the panel
 - **Password** or a private **SSH key**
-- SSH port — default **22**
+- SSH port - default **22**
 
 !!! tip "Tip"
     If you can’t connect, double-check the IP, port, and whether the server is online in the panel. If the password fails, reset it in the panel or contact support.
@@ -19,7 +19,7 @@ SSH (Secure Shell) is the standard way to connect to a Linux server. You’ll fi
 | **[ClientOSH](https://github.com/hdmain/clientosh)** | Windows, Linux, macOS | SSH + SFTP + RDP in one window (recommended) |
 | **[PuTTY](https://www.putty.org/)** | Windows | Classic lightweight SSH client |
 | **[Termius](https://termius.com/)** | Windows, macOS, Linux, mobile | Modern client with synced hosts |
-| System terminal | Windows 10/11, macOS, Linux | Built-in OpenSSH — no install needed |
+| System terminal | Windows 10/11, macOS, Linux | Built-in OpenSSH - no install needed |
 
 ## ClientOSH (recommended)
 
@@ -29,7 +29,7 @@ A lightweight native SSH/SFTP/RDP client: [github.com/hdmain/clientosh](https://
 2. Launch **clientosh**.
 3. On the dashboard, create an **SSH** session.
 4. Enter host (IP), username, port `22`, and choose password or key auth.
-5. Connect — the terminal opens in the workspace. Open SFTP with the folder icon.
+5. Connect - the terminal opens in the workspace. Open SFTP with the folder icon.
 
 Quick connect from the command line:
 
@@ -48,7 +48,7 @@ clientosh ssh root@203.0.113.10 --name vps
 7. Enter username (e.g. `root`) and password.
 
 !!! note "Passwords in PuTTY"
-    Characters won’t appear while typing — that’s normal. Paste with the right mouse button.
+    Characters won’t appear while typing - that’s normal. Paste with the right mouse button.
 
 ## Termius
 
@@ -113,7 +113,7 @@ Keys are more secure than passwords.
 | `Connection timed out` | IP, firewall, whether the VPS is running |
 | `Connection refused` | SSH service running, port not changed |
 | `Permission denied` | Password / key / username |
-| Host key changed | Server was reinstalled — remove the old `known_hosts` entry |
+| Host key changed | Server was reinstalled - remove the old `known_hosts` entry |
 
 Remove an old fingerprint (Linux/macOS/Windows OpenSSH):
 

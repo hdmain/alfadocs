@@ -1,4 +1,4 @@
-# Pulpit zdalny (RDP)
+﻿# Pulpit zdalny (RDP)
 
 RDP służy do połączenia z serwerem **Windows**. Dane (IP, użytkownik, hasło) znajdziesz w panelu AlfaHost.
 
@@ -7,7 +7,7 @@ RDP służy do połączenia z serwerem **Windows**. Dane (IP, użytkownik, hasł
 - Adres IP serwera
 - Użytkownik (np. `Administrator`)
 - Hasło
-- Port RDP — domyślnie **3389**
+- Port RDP - domyślnie **3389**
 
 ## ClientOSH
 
@@ -16,13 +16,13 @@ ClientOSH ma wbudowany klient RDP (FreeRDP) w tym samym oknie co SSH/SFTP.
 1. Pobierz z [Releases](https://github.com/hdmain/clientosh/releases).
 2. Utwórz sesję **RDP**.
 3. Podaj host, użytkownika i hasło.
-4. Połącz się — pulpit renderuje się w panelu aplikacji.
+4. Połącz się - pulpit renderuje się w panelu aplikacji.
 
 ```bash
 clientosh rdp Administrator@203.0.113.10 --name windows
 ```
 
-## Windows — Połączenie pulpitu zdalnego
+## Windows - Połączenie pulpitu zdalnego
 
 1. Wciśnij `Win + R`, wpisz `mstsc` i Enter.
 2. W polu Komputer wpisz IP serwera.

@@ -1,4 +1,4 @@
-# Pierwsze kroki na serwerze
+﻿# Pierwsze kroki na serwerze
 
 Po pierwszym zalogowaniu przez [SSH](ssh.md) warto zrobić kilka podstawowych rzeczy.
 
@@ -55,7 +55,7 @@ firewall-cmd --reload
 
 ## 5. Klucze SSH zamiast hasła
 
-Patrz sekcja o kluczach w poradniku [Logowanie przez SSH](ssh.md#logowanie-kluczem-ssh). Po działającym kluczu możesz wyłączyć logowanie hasłem w `/etc/ssh/sshd_config` — tylko jeśli masz pewność, że klucz działa.
+Patrz sekcja o kluczach w poradniku [Logowanie przez SSH](ssh.md#logowanie-kluczem-ssh). Po działającym kluczu możesz wyłączyć logowanie hasłem w `/etc/ssh/sshd_config` - tylko jeśli masz pewność, że klucz działa.
 
 ## 6. Sprawdź zasoby
 

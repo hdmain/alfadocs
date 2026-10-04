@@ -1,6 +1,6 @@
-# File transfer (SFTP)
+﻿# File transfer (SFTP)
 
-SFTP uses the same SSH connection — same IP, user, and password/key.
+SFTP uses the same SSH connection - same IP, user, and password/key.
 
 ## ClientOSH
 

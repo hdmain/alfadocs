@@ -1,4 +1,4 @@
-# First steps on the server
+﻿# First steps on the server
 
 After your first [SSH](ssh.md) login, a few basics go a long way.
 
@@ -55,7 +55,7 @@ firewall-cmd --reload
 
 ## 5. Prefer SSH keys over passwords
 
-See the key section in [SSH login](ssh.md#ssh-key-login). Once the key works, you can disable password login in `/etc/ssh/sshd_config` — only if you’re sure the key works.
+See the key section in [SSH login](ssh.md#ssh-key-login). Once the key works, you can disable password login in `/etc/ssh/sshd_config` - only if you’re sure the key works.
 
 ## 6. Check resources
 

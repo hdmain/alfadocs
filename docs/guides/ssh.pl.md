@@ -1,13 +1,13 @@
-# Logowanie przez SSH
+﻿# Logowanie przez SSH
 
 SSH (Secure Shell) to standardowy sposób połączenia z serwerem Linux. Dane do logowania (IP, użytkownik, hasło lub klucz) znajdziesz w panelu AlfaHost po aktywacji usługi.
 
 ## Czego potrzebujesz
 
 - **Adres IP** serwera (np. `203.0.113.10`)
-- **Użytkownik** — zwykle `root` (Linux) albo inny podany w panelu
+- **Użytkownik** - zwykle `root` (Linux) albo inny podany w panelu
 - **Hasło** albo **klucz prywatny SSH**
-- Port SSH — domyślnie **22**
+- Port SSH - domyślnie **22**
 
 !!! tip "Wskazówka"
     Jeśli nie możesz się połączyć, sprawdź IP, port i czy serwer jest online w panelu. Przy błędzie hasła zresetuj je w panelu lub napisz na support.
@@ -19,7 +19,7 @@ SSH (Secure Shell) to standardowy sposób połączenia z serwerem Linux. Dane do
 | **[ClientOSH](https://github.com/hdmain/clientosh)** | Windows, Linux, macOS | SSH + SFTP + RDP w jednym oknie (polecamy) |
 | **[PuTTY](https://www.putty.org/)** | Windows | Klasyczny, lekki klient SSH |
 | **[Terminus](https://termius.com/)** *(Termius)* | Windows, macOS, Linux, mobile | Nowoczesny klient z synchronizacją hostów |
-| Terminal systemowy | Windows 10/11, macOS, Linux | Wbudowany OpenSSH — bez instalacji |
+| Terminal systemowy | Windows 10/11, macOS, Linux | Wbudowany OpenSSH - bez instalacji |
 
 ## ClientOSH (zalecany)
 
@@ -29,7 +29,7 @@ Lekki, natywny klient SSH/SFTP/RDP: [github.com/hdmain/clientosh](https://github
 2. Uruchom **clientosh**.
 3. Na dashboardzie utwórz sesję **SSH**.
 4. Wpisz host (IP), użytkownika, port `22` i wybierz hasło albo klucz.
-5. Połącz się — terminal otworzy się w workspace. SFTP włączysz ikoną folderu.
+5. Połącz się - terminal otworzy się w workspace. SFTP włączysz ikoną folderu.
 
 Szybkie połączenie z linii poleceń:
 
@@ -48,7 +48,7 @@ clientosh ssh root@203.0.113.10 --name vps
 7. Podaj użytkownika (np. `root`) i hasło.
 
 !!! note "Hasło w PuTTY"
-    Podczas wpisywania hasła znaki się nie pokazują — to normalne. Wklejanie: prawy przycisk myszy.
+    Podczas wpisywania hasła znaki się nie pokazują - to normalne. Wklejanie: prawy przycisk myszy.
 
 ## Termius / Terminus
 
@@ -113,7 +113,7 @@ Klucze są bezpieczniejsze niż hasło.
 | `Connection timed out` | IP, firewall, czy VPS jest uruchomiony |
 | `Connection refused` | Czy usługa SSH działa, czy port nie jest zmieniony |
 | `Permission denied` | Hasło / klucz / nazwa użytkownika |
-| Host key changed | Serwer był reinstallowany — usuń stary wpis z `known_hosts` |
+| Host key changed | Serwer był reinstallowany - usuń stary wpis z `known_hosts` |
 
 Usunięcie starego fingerprintu (Linux/macOS/Windows OpenSSH):
 

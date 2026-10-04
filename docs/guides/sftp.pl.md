@@ -1,6 +1,6 @@
-# Przesyłanie plików (SFTP)
+﻿# Przesyłanie plików (SFTP)
 
-SFTP działa przez to samo połączenie SSH — używasz tego samego IP, użytkownika i hasła/klucza.
+SFTP działa przez to samo połączenie SSH - używasz tego samego IP, użytkownika i hasła/klucza.
 
 ## ClientOSH
 
