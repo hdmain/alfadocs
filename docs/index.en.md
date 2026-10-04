@@ -1,24 +1,16 @@
 # AlfaHost Docs
 
-Welcome to the **AlfaHost** documentation.
+Official **AlfaHost** documentation — VPS, game servers and dedicated machines with Anti-DDoS protection.
 
-Official docs for AlfaHost services — VPS, game servers and dedicated machines with Anti-DDoS protection.
+## Guides
 
-## Quick start
+| Topic | Description |
+| --- | --- |
+| [SSH login](guides/ssh.md) | Connect to a Linux server (PuTTY, Terminus, ClientOSH, terminal) |
+| [File transfer (SFTP)](guides/sftp.md) | Upload and download files to your server |
+| [First steps on the server](guides/first-steps.md) | What to do right after the first login |
+| [Remote desktop (RDP)](guides/rdp.md) | Connect to a Windows VPS |
 
-1. Edit files in the `docs/` directory
-2. Push changes to the `main` branch
-3. GitHub Actions will build and publish the site automatically
+## Need help?
 
-## Languages
-
-This documentation is available in **Polish** and **English**. Use the language switcher in the site header.
-
-## Local preview
-
-```bash
-pip install -r requirements.txt
-mkdocs serve
-```
-
-Then open [http://127.0.0.1:8000](http://127.0.0.1:8000).
+Email [support@alfahost.eu](mailto:support@alfahost.eu).

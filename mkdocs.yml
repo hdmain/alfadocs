@@ -50,7 +50,11 @@ plugins:
           build: true
           nav_translations:
             Start: Home
-            Przewodnik: Guide
+            Poradniki: Guides
+            Logowanie przez SSH: SSH login
+            Przesyłanie plików (SFTP): File transfer (SFTP)
+            Pierwsze kroki na serwerze: First steps on the server
+            Pulpit zdalny (RDP): Remote desktop (RDP)
 
 markdown_extensions:
   - admonition
@@ -65,4 +69,8 @@ markdown_extensions:
 
 nav:
   - Start: index.md
-  - Przewodnik: guide.md
+  - Poradniki:
+      - Logowanie przez SSH: guides/ssh.md
+      - Przesyłanie plików (SFTP): guides/sftp.md
+      - Pierwsze kroki na serwerze: guides/first-steps.md
+      - Pulpit zdalny (RDP): guides/rdp.md
