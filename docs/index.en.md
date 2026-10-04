@@ -8,6 +8,7 @@ Documentation for AlfaHost services: VPS, game servers and dedicated machines wi
 - [File transfer (SFTP)](guides/sftp.md) - upload and download files to your server
 - [First steps on the server](guides/first-steps.md) - what to do right after the first login
 - [Remote desktop (RDP)](guides/rdp.md) - connect to a Windows VPS
+- [NAT VPS - how it works and limits](guides/nat-vps.md) - ports, SSH, CPU/RAM/disk, Mbps and monthly transfer
 
 ## Support
 
