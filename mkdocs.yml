@@ -27,7 +27,6 @@ theme:
         icon: material/brightness-4
         name: Tryb jasny / Light mode
   features:
-    - navigation.instant
     - navigation.tracking
     - navigation.sections
     - navigation.top
