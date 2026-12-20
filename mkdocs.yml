@@ -34,6 +34,12 @@ theme:
     - search.highlight
     - content.code.copy
 
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/ai-actions.js
+
 plugins:
   - search
   - i18n:
