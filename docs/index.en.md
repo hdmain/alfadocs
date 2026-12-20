@@ -2,7 +2,20 @@
 
 Documentation for AlfaHost services: VPS, game servers and dedicated machines with Anti-DDoS protection.
 
-## Guides
+## Getting started in the panel
+
+- [Registration and first login](guides/account.md)
+- [Topping up your wallet](guides/wallet.md) - BLIK, crypto, referral code
+- [Buying and launching a server](guides/buy-server.md)
+- [Server panel](guides/server-panel.md) - console, start/stop, files
+- [Backups](guides/backups.md)
+- [MySQL databases](guides/databases.md)
+- [Renewing a server and expiry](guides/renewal.md)
+- [Account security](guides/security.md) - 2FA, devices
+- [API keys](guides/api-keys.md)
+- [Support](guides/support.md)
+
+## Technical guides
 
 - [SSH login](guides/ssh.md) - connect to a Linux server (PuTTY, Termius, ClientOSH, terminal)
 - [File transfer (SFTP)](guides/sftp.md) - upload and download files to your server

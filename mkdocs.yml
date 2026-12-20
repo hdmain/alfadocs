@@ -51,6 +51,18 @@ plugins:
           nav_translations:
             Start: Home
             Poradniki: Guides
+            Panel AlfaHost: AlfaHost panel
+            Poradniki techniczne: Technical guides
+            Rejestracja i pierwsze logowanie: Registration and first login
+            Doładowanie portfela: Topping up your wallet
+            Zakup i uruchomienie serwera: Buying and launching a server
+            Panel serwera: Server panel
+            Kopie zapasowe: Backups
+            Bazy danych MySQL: MySQL databases
+            Przedłużanie serwera i wygaśnięcie: Renewing a server and expiry
+            Bezpieczeństwo konta: Account security
+            Klucze API: API keys
+            Wsparcie: Support
             Logowanie przez SSH: SSH login
             Przesyłanie plików (SFTP): File transfer (SFTP)
             Pierwsze kroki na serwerze: First steps on the server
@@ -70,7 +82,18 @@ markdown_extensions:
 
 nav:
   - Start: index.md
-  - Poradniki:
+  - Panel AlfaHost:
+      - Rejestracja i pierwsze logowanie: guides/account.md
+      - Doładowanie portfela: guides/wallet.md
+      - Zakup i uruchomienie serwera: guides/buy-server.md
+      - Panel serwera: guides/server-panel.md
+      - Kopie zapasowe: guides/backups.md
+      - Bazy danych MySQL: guides/databases.md
+      - Przedłużanie serwera i wygaśnięcie: guides/renewal.md
+      - Bezpieczeństwo konta: guides/security.md
+      - Klucze API: guides/api-keys.md
+      - Wsparcie: guides/support.md
+  - Poradniki techniczne:
       - Logowanie przez SSH: guides/ssh.md
       - Przesyłanie plików (SFTP): guides/sftp.md
       - Pierwsze kroki na serwerze: guides/first-steps.md
