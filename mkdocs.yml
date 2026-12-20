@@ -2,8 +2,6 @@ site_name: AlfaHost Docs
 site_description: Dokumentacja AlfaHost / AlfaHost documentation
 site_url: https://docs.alfahost.eu/
 site_author: AlfaHost
-repo_url: https://github.com/hdmain/alfadocs
-repo_name: hdmain/alfadocs
 copyright: Copyright &copy; AlfaHost
 
 theme:
