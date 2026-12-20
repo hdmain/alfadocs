@@ -6,7 +6,8 @@
       failed: "Nie udało się skopiować",
       claude: "Otwórz w Claude",
       chatgpt: "Otwórz w ChatGPT",
-      prompt: "Przeczytaj tę stronę dokumentacji AlfaHost i pomóż mi według niej: ",
+      prompt: "Poniżej treść strony dokumentacji AlfaHost. Użyj jej, aby mi pomóc.\n\n",
+      paste: "Treść strony dokumentacji AlfaHost jest w moim schowku. Wkleję ją poniżej (Ctrl+V), a Ty użyj jej, aby mi pomóc.\n\n",
       hint: "Skopiuj treść strony lub otwórz ją od razu w asystencie AI."
     },
     en: {
@@ -15,7 +16,8 @@
       failed: "Copy failed",
       claude: "Open in Claude",
       chatgpt: "Open in ChatGPT",
-      prompt: "Read this AlfaHost documentation page and help me using it: ",
+      prompt: "Below is an AlfaHost documentation page. Use it to help me.\n\n",
+      paste: "The AlfaHost documentation page is in my clipboard. I will paste it below (Ctrl+V); use it to help me.\n\n",
       hint: "Copy the page content or open it straight in an AI assistant."
     }
   };
@@ -106,8 +108,6 @@
     if (!h1) return;
     var lang = (document.documentElement.lang || "pl").slice(0, 2);
     var s = T[lang] || T.pl;
-    var pageUrl = location.href.split("#")[0];
-    var q = encodeURIComponent(s.prompt + pageUrl);
 
     var box = document.createElement("div");
     box.className = "md-ai-actions";
@@ -115,10 +115,23 @@
       '<span class="md-ai-actions__hint">' + s.hint + "</span>" +
       '<div class="md-ai-actions__buttons">' +
       '<button type="button" class="md-ai-btn md-ai-btn--primary">' + ICON_COPY + "<span>" + s.copy + "</span></button>" +
-      '<a class="md-ai-btn" target="_blank" rel="noopener" href="https://claude.ai/new?q=' + q + '">' + ICON_SPARK + "<span>" + s.claude + "</span></a>" +
-      '<a class="md-ai-btn" target="_blank" rel="noopener" href="https://chatgpt.com/?q=' + q + '">' + ICON_SPARK + "<span>" + s.chatgpt + "</span></a>" +
+      '<a class="md-ai-btn" data-ai="claude" target="_blank" rel="noopener" href="https://claude.ai/new">' + ICON_SPARK + "<span>" + s.claude + "</span></a>" +
+      '<a class="md-ai-btn" data-ai="chatgpt" target="_blank" rel="noopener" href="https://chatgpt.com/">' + ICON_SPARK + "<span>" + s.chatgpt + "</span></a>" +
       "</div>";
     h1.insertAdjacentElement("afterend", box);
+
+    var MAX_URL_TEXT = 6000; // encoded characters that fit safely in a ?q= URL
+    var bases = { claude: "https://claude.ai/new?q=", chatgpt: "https://chatgpt.com/?q=" };
+    Array.prototype.forEach.call(box.querySelectorAll("a[data-ai]"), function (a) {
+      a.addEventListener("click", function () {
+        var text = pageMarkdown();
+        copy(text).catch(function () {}); // always keep a copy in the clipboard as a fallback
+        var full = encodeURIComponent(s.prompt + text);
+        // full page text in the link when it fits; otherwise the page is pasted from the clipboard
+        a.href = bases[a.getAttribute("data-ai")] +
+          (full.length <= MAX_URL_TEXT ? full : encodeURIComponent(s.paste));
+      });
+    });
 
     var btn = box.querySelector("button");
     var label = btn.querySelector("span");
