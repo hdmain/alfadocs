@@ -13,6 +13,7 @@ Dokumentacja usług AlfaHost: VPS, serwery gier i maszyny dedykowane z ochroną 
 - [Przedłużanie serwera i wygaśnięcie](guides/renewal.md)
 - [Bezpieczeństwo konta](guides/security.md) - 2FA, urządzenia
 - [Klucze API](guides/api-keys.md)
+- [Podłączenie MCP do narzędzi AI](guides/mcp.md) - Claude, Claude Code, Cursor, Codex
 - [Wsparcie](guides/support.md)
 
 ## Poradniki techniczne

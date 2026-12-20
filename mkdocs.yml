@@ -68,6 +68,7 @@ plugins:
             Przedłużanie serwera i wygaśnięcie: Renewing a server and expiry
             Bezpieczeństwo konta: Account security
             Klucze API: API keys
+            Podłączenie MCP do narzędzi AI: Connecting MCP to AI tools
             Wsparcie: Support
             Logowanie przez SSH: SSH login
             Przesyłanie plików (SFTP): File transfer (SFTP)
@@ -98,6 +99,7 @@ nav:
       - Przedłużanie serwera i wygaśnięcie: guides/renewal.md
       - Bezpieczeństwo konta: guides/security.md
       - Klucze API: guides/api-keys.md
+      - Podłączenie MCP do narzędzi AI: guides/mcp.md
       - Wsparcie: guides/support.md
   - Poradniki techniczne:
       - Logowanie przez SSH: guides/ssh.md

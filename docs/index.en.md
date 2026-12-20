@@ -13,6 +13,7 @@ Documentation for AlfaHost services: VPS, game servers and dedicated machines wi
 - [Renewing a server and expiry](guides/renewal.md)
 - [Account security](guides/security.md) - 2FA, devices
 - [API keys](guides/api-keys.md)
+- [Connecting MCP to AI tools](guides/mcp.md) - Claude, Claude Code, Cursor, Codex
 - [Support](guides/support.md)
 
 ## Technical guides
