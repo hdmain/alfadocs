@@ -12,13 +12,6 @@ theme:
   logo: assets/images/logo.svg
   favicon: assets/images/favicon.ico
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: red
-      accent: red
-      toggle:
-        icon: material/brightness-7
-        name: Tryb ciemny / Dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: red
@@ -26,6 +19,13 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Tryb jasny / Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: red
+      accent: red
+      toggle:
+        icon: material/brightness-7
+        name: Tryb ciemny / Dark mode
   features:
     - navigation.tracking
     - navigation.sections
