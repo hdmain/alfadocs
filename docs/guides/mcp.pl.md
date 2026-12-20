@@ -36,27 +36,23 @@ claude mcp add --transport http alfahost https://cp.alfahost.eu/api/mcp \
 
 Sprawdź: `claude mcp list`, a w sesji komenda `/mcp`. Aby serwer był dostępny w każdym projekcie, dodaj `--scope user`.
 
-## Claude (aplikacja Desktop)
+## Claude (aplikacja Desktop i claude.ai)
 
-Okno **Connectors** w Claude obsługuje zdalne serwery bez uwierzytelniania lub z OAuth, a AlfaHost używa klucza w nagłówku. Najprościej użyć mostka `mcp-remote` (wymaga Node.js). W pliku konfiguracji (**Settings → Developer → Edit Config**, plik `claude_desktop_config.json`) dodaj:
+Najłatwiej: w aplikacji Claude dodajesz własny łącznik (custom connector). Nie potrzebujesz żadnych plików konfiguracyjnych.
 
-```json
-{
-  "mcpServers": {
-    "alfahost": {
-      "command": "npx",
-      "args": [
-        "-y", "mcp-remote",
-        "https://cp.alfahost.eu/api/mcp",
-        "--header", "Authorization:${ALFAHOST_AUTH}"
-      ],
-      "env": { "ALFAHOST_AUTH": "Bearer ahk_TWOJ_KLUCZ" }
-    }
-  }
-}
-```
+1. Otwórz listę łączników (**Connectors**) i kliknij **Add → Add custom connector**.
 
-Zrestartuj aplikację. Narzędzia AlfaHost pojawią się w oknie rozmowy.
+    ![Menu Add z opcją Add custom connector](../assets/screens/mcp-claude-1.png)
+
+2. W polu **Server URL** wpisz `https://cp.alfahost.eu/api/mcp` i kliknij **Continue**. Claude pokaże ostrzeżenie, że łącznik nie jest zweryfikowany przez Anthropic. To normalne dla własnych serwerów, a ten działa na Twoim koncie AlfaHost.
+
+    ![Okno z adresem serwera](../assets/screens/mcp-claude-2.png)
+
+3. Claude sam wykryje metodę logowania **API key**. Wpisz dowolną **nazwę** (np. "AlfaHost MCP"), wklej **klucz API** (`ahk_...`) i zostaw **Send as: Authorization: Bearer**. Kliknij **Add**.
+
+    ![Podanie klucza API](../assets/screens/mcp-claude-3.png)
+
+Narzędzia AlfaHost pojawią się w rozmowie. Przy pierwszym użyciu Claude zapyta o zgodę na wywołanie narzędzia.
 
 ## Cursor
 
@@ -98,10 +94,7 @@ Listę serwerów pokazuje `codex mcp list`. Starsze wersje Codex mogą wymagać 
 
 ## ChatGPT
 
-Łączniki (connectors) w ChatGPT działają ze zdalnymi serwerami MCP bez uwierzytelniania lub z logowaniem OAuth. AlfaHost korzysta z klucza w nagłówku `Authorization`, więc **nie podłączysz go bezpośrednio** w ustawieniach ChatGPT. Do pracy z serwerami przez narzędzie OpenAI użyj **Codex** (opis wyżej).
-
-!!! note
-    Narzędzia AI szybko się zmieniają. Jeśli Twoja wersja ChatGPT pozwala na własny nagłówek autoryzacji, użyj adresu `https://cp.alfahost.eu/api/mcp` i nagłówka `Authorization: Bearer ahk_...`.
+W ChatGPT łączniki (connectors) dodaje się w ustawieniach, w trybie developera, jako własny serwer MCP z adresem `https://cp.alfahost.eu/api/mcp`. Dostępność tej opcji i metod logowania zależy od planu i wersji ChatGPT. Jeśli możesz podać własny nagłówek `Authorization: Bearer ahk_...` lub klucz API, użyj go. Jeśli dostępne jest tylko OAuth albo brak uwierzytelniania, tego serwera tam nie podłączysz. Wtedy użyj **Codex** (opis wyżej).
 
 ## Test połączenia
 

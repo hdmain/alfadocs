@@ -36,27 +36,23 @@ claude mcp add --transport http alfahost https://cp.alfahost.eu/api/mcp \
 
 Check with `claude mcp list`, or `/mcp` inside a session. Add `--scope user` to make it available in every project.
 
-## Claude (Desktop app)
+## Claude (Desktop app and claude.ai)
 
-The **Connectors** window in Claude supports remote servers with no authentication or with OAuth, while AlfaHost uses a key in a header. The simplest way is the `mcp-remote` bridge (needs Node.js). In the config file (**Settings → Developer → Edit Config**, file `claude_desktop_config.json`) add:
+The easiest option: add a custom connector in the Claude app. No config files needed.
 
-```json
-{
-  "mcpServers": {
-    "alfahost": {
-      "command": "npx",
-      "args": [
-        "-y", "mcp-remote",
-        "https://cp.alfahost.eu/api/mcp",
-        "--header", "Authorization:${ALFAHOST_AUTH}"
-      ],
-      "env": { "ALFAHOST_AUTH": "Bearer ahk_YOUR_KEY" }
-    }
-  }
-}
-```
+1. Open the connectors list (**Connectors**) and click **Add → Add custom connector**.
 
-Restart the app. The AlfaHost tools appear in the chat window.
+    ![Add menu with the Add custom connector option](../assets/screens/mcp-claude-1.png)
+
+2. In **Server URL** enter `https://cp.alfahost.eu/api/mcp` and click **Continue**. Claude shows a warning that the connector is not verified by Anthropic. That is normal for your own servers, and this one runs on your AlfaHost account.
+
+    ![Server URL dialog](../assets/screens/mcp-claude-2.png)
+
+3. Claude detects the **API key** sign-in method on its own. Enter any **name** (e.g. "AlfaHost MCP"), paste your **API key** (`ahk_...`) and leave **Send as: Authorization: Bearer**. Click **Add**.
+
+    ![Entering the API key](../assets/screens/mcp-claude-3.png)
+
+The AlfaHost tools show up in the chat. On first use Claude asks for permission to call a tool.
 
 ## Cursor
 
@@ -98,10 +94,7 @@ codex
 
 ## ChatGPT
 
-Connectors in ChatGPT work with remote MCP servers that need no authentication or use OAuth sign-in. AlfaHost uses a key in the `Authorization` header, so you **cannot connect it directly** in ChatGPT settings. To work with servers through an OpenAI tool, use **Codex** (above).
-
-!!! note
-    AI tools change quickly. If your ChatGPT version allows a custom authorization header, use `https://cp.alfahost.eu/api/mcp` with the header `Authorization: Bearer ahk_...`.
+In ChatGPT, connectors are added in settings (developer mode) as a custom MCP server with the address `https://cp.alfahost.eu/api/mcp`. Availability of this option and of sign-in methods depends on your plan and ChatGPT version. If you can provide a custom `Authorization: Bearer ahk_...` header or an API key, use it. If only OAuth or no authentication is offered, you cannot connect this server there. In that case use **Codex** (above).
 
 ## Testing the connection
 
